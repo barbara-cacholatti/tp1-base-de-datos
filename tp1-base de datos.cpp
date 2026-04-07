@@ -180,7 +180,7 @@ void insertar(int clave, string dato) {
         posInsercion++;
     }
 
-    // 🟢 CASO A: hay espacio
+    //  CASO A: hay espacio
     if (cant < N) {
         for (int i = cant; i > posInsercion; i--) {
             datos[bloqueInicio + i] = datos[bloqueInicio + i - 1];
@@ -190,7 +190,7 @@ void insertar(int clave, string dato) {
         return;
     }
 
-    // 🔵 CASO B1: overflow (inserción en medio)
+    //  CASO B1: overflow (inserción en medio)
     if (posInsercion < N) {
         if (OVER >= OMAX) {
             cout << "Overflow lleno\n";
@@ -213,7 +213,7 @@ void insertar(int clave, string dato) {
         return;
     }
 
-    // 🔴 CASO B2: nuevo bloque
+    // CASO B2: nuevo bloque
     if (cant >= N / 2) {
         if (bloqueInicio + N >= PMAX) {
             cout << "Reorganizar archivo\n";
